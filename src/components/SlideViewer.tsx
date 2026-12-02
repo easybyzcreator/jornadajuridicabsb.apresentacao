@@ -1295,16 +1295,16 @@ function renderSlideContent(
                 CONVERSE COM NOSSO TIME - CLIQUE PARA ABRIR WHATSAPP
               </h3>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-4 max-w-2xl mx-auto">
-              {/* PAULO (Laranja UL) */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-4 max-w-4xl mx-auto">
+              {/* PAULO (Universo Lúdico) */}
               <a
                 href="https://wa.me/5535992196824?text=Ol%C3%A1%20Paulo!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20Viagem%20Acad%C3%AAmica%20a%20Bras%C3%ADlia."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center justify-between gap-3 bg-white hover:bg-[#D4A52C]/[0.08] p-2.5 sm:p-3 rounded-xl sm:rounded-2xl border-2 border-[#17382D]/15 hover:border-[#D4A52C] shadow-2xs hover:shadow-md transition-all duration-200 transform hover:-translate-y-0.5 cursor-pointer"
+                className="group flex items-center justify-between gap-2 sm:gap-3 bg-white hover:bg-[#D4A52C]/[0.08] p-2.5 sm:p-3 rounded-xl sm:rounded-2xl border-2 border-[#17382D]/15 hover:border-[#D4A52C] shadow-2xs hover:shadow-md transition-all duration-200 transform hover:-translate-y-0.5 cursor-pointer"
                 title="Conversar com Paulo Kroeff no WhatsApp"
               >
-                <div className="flex items-center gap-3">
+                <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
                   <div className="w-11 h-11 sm:w-14 sm:h-14 rounded-full overflow-hidden border-2 border-[#D4A52C] shrink-0 shadow-xs bg-[#17382D]/5 group-hover:scale-105 transition-transform">
                     <img 
                       src="https://i.ibb.co/N28G3fQS/paulo.jpg" 
@@ -1313,25 +1313,32 @@ function renderSlideContent(
                       className="w-full h-full object-cover object-center"
                     />
                   </div>
-                  <div>
-                    <span className="font-display text-xs sm:text-sm font-extrabold text-[#17382D] block group-hover:text-[#9E7611] transition-colors">Paulo Kroeff</span>
-                    <span className="text-[11px] sm:text-xs text-[#9E7611] font-bold block tabular-nums">+55 35 99219-6824</span>
+                  <div className="min-w-0">
+                    <span className="font-display text-xs sm:text-sm font-extrabold text-[#17382D] block group-hover:text-[#9E7611] transition-colors truncate">Paulo Kroeff</span>
+                    <span className="text-[11px] sm:text-xs text-[#9E7611] font-bold block tabular-nums whitespace-nowrap">+55 35 99219-6824</span>
                   </div>
                 </div>
-                <div className="bg-[#D4A52C]/20 group-hover:bg-[#D4A52C] text-[#9E7611] group-hover:text-[#17382D] p-2 rounded-xl transition-colors shrink-0">
-                  <MessageCircle className="w-4 h-4" />
+                <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
+                  <img
+                    src="/logos/universo-ludico.png"
+                    alt="Universo Lúdico"
+                    className="h-7 sm:h-9 w-auto object-contain"
+                  />
+                  <div className="bg-[#D4A52C]/20 group-hover:bg-[#D4A52C] text-[#9E7611] group-hover:text-[#17382D] p-2 rounded-xl transition-colors shrink-0">
+                    <MessageCircle className="w-4 h-4" />
+                  </div>
                 </div>
               </a>
 
-              {/* PATI (Verde Pati) */}
+              {/* PATI (Pati Tour - Verde) */}
               <a
                 href="https://wa.me/5519997474575?text=Ol%C3%A1%20Pati!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20Viagem%20Acad%C3%AAmica%20a%20Bras%C3%ADlia."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center justify-between gap-3 bg-white hover:bg-[#083904]/[0.05] p-2.5 sm:p-3 rounded-xl sm:rounded-2xl border-2 border-[#17382D]/15 hover:border-[#083904] shadow-2xs hover:shadow-md transition-all duration-200 transform hover:-translate-y-0.5 cursor-pointer"
+                className="group flex items-center justify-between gap-2 sm:gap-3 bg-white hover:bg-[#083904]/[0.05] p-2.5 sm:p-3 rounded-xl sm:rounded-2xl border-2 border-[#17382D]/15 hover:border-[#083904] shadow-2xs hover:shadow-md transition-all duration-200 transform hover:-translate-y-0.5 cursor-pointer"
                 title="Conversar com Pati Guimarães no WhatsApp"
               >
-                <div className="flex items-center gap-3">
+                <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
                   <div className="w-11 h-11 sm:w-14 sm:h-14 rounded-full overflow-hidden border-2 border-[#083904] shrink-0 shadow-xs bg-[#17382D]/5 group-hover:scale-105 transition-transform">
                     <img 
                       src="https://i.ibb.co/1GjgTw22/patiii.jpg" 
@@ -1340,13 +1347,20 @@ function renderSlideContent(
                       className="w-full h-full object-cover object-center"
                     />
                   </div>
-                  <div>
-                    <span className="font-display text-xs sm:text-sm font-extrabold text-[#17382D] block group-hover:text-[#083904] transition-colors">Pati Guimarães</span>
-                    <span className="text-[11px] sm:text-xs text-[#083904] font-bold block tabular-nums">+55 19 99747-4575</span>
+                  <div className="min-w-0">
+                    <span className="font-display text-xs sm:text-sm font-extrabold text-[#17382D] block group-hover:text-[#083904] transition-colors truncate">Pati Guimarães</span>
+                    <span className="text-[11px] sm:text-xs text-[#083904] font-bold block tabular-nums whitespace-nowrap">+55 19 99747-4575</span>
                   </div>
                 </div>
-                <div className="bg-[#083904]/10 group-hover:bg-[#083904] text-[#083904] group-hover:text-white p-2 rounded-xl transition-colors shrink-0">
-                  <MessageCircle className="w-4 h-4" />
+                <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
+                  <img
+                    src="/logos/patitour-verde.png"
+                    alt="Pati Tour"
+                    className="h-9 sm:h-11 w-auto object-contain"
+                  />
+                  <div className="bg-[#083904]/10 group-hover:bg-[#083904] text-[#083904] group-hover:text-white p-2 rounded-xl transition-colors shrink-0">
+                    <MessageCircle className="w-4 h-4" />
+                  </div>
                 </div>
               </a>
             </div>
