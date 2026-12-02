@@ -1,0 +1,6 @@
+{
+  "name": "Jornada Jurídica BSB - Apresentação",
+  "description": "Apresentação e guia interativo da Jornada Jurídica em Brasília (DF) para estudantes de Direito da sua universidade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
